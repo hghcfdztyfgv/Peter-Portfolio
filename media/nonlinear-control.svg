@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1320" height="1818" viewBox="0 0 440 606">
+<title>LQR with nonlinear transformations</title>
+<defs><marker id="arrow" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto"><path d="M0 0 9 4.5 0 9Z" fill="#59545b"/></marker></defs>
+<rect width="440" height="606" fill="#fff"/><g font-family="Arial, Liberation Sans, sans-serif">
+<text x="20" y="34" font-size="18" fill="#991c34" font-weight="700" text-anchor="start">02</text>
+<text x="54" y="34" font-size="18" fill="#242329" font-weight="700" text-anchor="start">LQR with nonlinear transformations</text>
+<path stroke="#e5e1e1" d="M20 52H420"/>
+<text x="220" y="85" font-size="17" fill="#403c42" font-weight="400" text-anchor="middle">Position and velocity errors</text>
+<path d="M220 95V115" fill="none" stroke="#59545b" stroke-width="1.9" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<rect x="105" y="116" width="230" height="44" rx="7" fill="#f5f4f4" stroke="#c9c6c7"/>
+<text x="220" y="144" font-size="17" fill="#27232a" font-weight="700" text-anchor="middle">Position LQR</text>
+<path d="M220 160V219" fill="none" stroke="#59545b" stroke-width="1.9" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<text x="232" y="195" font-size="16" fill="#403c42" font-weight="400" text-anchor="start">Desired force vector</text>
+<path d="M220 189H39V513H94" fill="none" stroke="#59545b" stroke-width="1.9" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<circle cx="220" cy="189" r="3.3" fill="#59545b"/>
+<g transform="translate(29,351) rotate(-90)">
+<text x="0" y="0" font-size="16" fill="#403c42" font-weight="400" text-anchor="middle">Total thrust magnitude</text>
+</g>
+<rect x="105" y="220" width="230" height="44" rx="7" fill="#fff1f2" stroke="#dca5ae"/>
+<text x="220" y="248" font-size="17" fill="#8e1a30" font-weight="700" text-anchor="middle">Force to attitude</text>
+<text x="393" y="238" font-size="16" fill="#403c42" font-weight="400" text-anchor="middle">Desired</text>
+<text x="393" y="256" font-size="16" fill="#403c42" font-weight="400" text-anchor="middle">yaw</text>
+<path d="M359 242H336" fill="none" stroke="#59545b" stroke-width="1.9" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<path d="M220 264V307" fill="none" stroke="#59545b" stroke-width="1.9" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<text x="232" y="291" font-size="16" fill="#403c42" font-weight="400" text-anchor="start">Desired attitude</text>
+<rect x="105" y="308" width="230" height="44" rx="7" fill="#f5f4f4" stroke="#c9c6c7"/>
+<text x="220" y="336" font-size="17" fill="#27232a" font-weight="700" text-anchor="middle">Attitude LQR</text>
+<path d="M220 352V403" fill="none" stroke="#59545b" stroke-width="1.9" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<text x="232" y="372" font-size="16" fill="#403c42" font-weight="400" text-anchor="start">Desired angular</text>
+<text x="232" y="391" font-size="16" fill="#403c42" font-weight="400" text-anchor="start">acceleration</text>
+<rect x="105" y="404" width="230" height="44" rx="7" fill="#fff1f2" stroke="#dca5ae"/>
+<text x="220" y="432" font-size="17" fill="#8e1a30" font-weight="700" text-anchor="middle">Acceleration to torque</text>
+<path d="M220 448V490" fill="none" stroke="#59545b" stroke-width="1.9" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<text x="232" y="475" font-size="16" fill="#403c42" font-weight="400" text-anchor="start">Desired torque</text>
+<rect x="95" y="491" width="250" height="44" rx="7" fill="#26242b" stroke="#26242b"/>
+<text x="220" y="519" font-size="17" fill="#ffffff" font-weight="700" text-anchor="middle">Rotor mixer</text>
+<path d="M220 535V563" fill="none" stroke="#59545b" stroke-width="1.9" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<text x="220" y="587" font-size="18" fill="#991c34" font-weight="700" text-anchor="middle">Thrust and tilt for each rotor</text>
+</g></svg>
