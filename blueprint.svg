@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 320" fill="none">
+ <defs><pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M0 0h24v24" stroke="#d7e6e7" stroke-width="1"/></pattern>
+ <radialGradient id="fade"><stop stop-color="white"/><stop offset=".62" stop-color="white" stop-opacity=".85"/><stop offset="1" stop-color="white" stop-opacity="0"/></radialGradient>
+ <mask id="edge"><rect width="540" height="320" fill="url(#fade)"/></mask></defs>
+ <rect width="540" height="320" fill="url(#grid)" mask="url(#edge)"/>
+ <g transform="translate(270 160) rotate(52)" stroke="#79a8ab" stroke-width=".9">
+ <path d="M0-194V207M-176-7H175" stroke-dasharray="7 4 2 4"/>
+ <path d="M-130 -57V45 M130 -57V45 M-65 112v43 M65 112v43 M-65 144H65M-68 147l6-6m124 6 6-6"/>
+ <circle r="144" stroke="#90b5b7" stroke-dasharray="2 5"/><path d="M-151 0a151 151 0 0 1 61-121 M151 0a151 151 0 0 1-79 132"/>
+ </g>
+ <g stroke="#498c8d" stroke-width="1"><path d="M69 76h12m-6-6v12M456 243h12m-6-6v12M390 108h59l24-24h33M166 186h-52l-28 28H32"/><circle cx="390" cy="108" r="3" fill="#fff"/><circle cx="166" cy="186" r="3" fill="#fff"/></g>
+</svg>
